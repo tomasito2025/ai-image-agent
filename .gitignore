@@ -10,14 +10,3 @@ test-kimi/
 .env.*
 !.env.example
 *.log
-
-
-
-
-
-
-
-
-
-
-
