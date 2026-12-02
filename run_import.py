@@ -1,0 +1,1 @@
+﻿import importlib,traceback\ntry:\n    m=importlib.import_module('app.vision.evaluator_engine')\n    print('Loaded module, attrs:', [a for a in dir(m) if a.startswith('Evaluator') or a=='EvaluatorEngine'])\nexcept Exception:\n    traceback.print_exc()\n

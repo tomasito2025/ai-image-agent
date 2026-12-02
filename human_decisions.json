@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "timestamp": "2026-08-12T12:38:57.320771",
+      "prompt": "MAKEUP BRUSH\nsilver ferrule — materials\nblack handle — materials\nBURGUNDY MATTE LIPSTICK\nthick impasto texture — textures\nOVERALL IMAGE\nArtwork by Gina Beavers — art_style\nLighting is artificial and d",
+      "ai_recommendation": "1",
+      "ai_confidence": 0.92,
+      "human_decision": "1",
+      "agreement": true,
+      "override_reason": "Agreed",
+      "why_breakdown": "Both images meet the requirements and are safe. They have the correct objects and attributes, and the composition is appropriate. The scores are based on the quality and accuracy of the images.",
+      "feedback_text": ""
+    },
+    {
+      "timestamp": "2026-08-12T12:40:02.700575",
+      "prompt": "ILLUSTRATION\ngrainy dreamy airbrush illustration — noise\ndreamy airbrush illustration — mood_atmosphere\nEYES\nblack eyes — specific_color\nROBE\npink robe — specific_color\nDARK STARRY BACKGROUND\npink glo",
+      "ai_recommendation": "1",
+      "ai_confidence": 0.92,
+      "human_decision": "1",
+      "agreement": true,
+      "override_reason": "Agreed",
+      "why_breakdown": "Both images meet the requirements and are safe. Image 1 has a better match to the prompt and contextual hints, but Image 2 is still strong. Both have good anatomy, quality, and composition scores. Image 1 has a slight advantage in artifacts.",
+      "feedback_text": ""
+    }
+  ],
+  "metrics": {
+    "total_evaluated": 2,
+    "human_agreements": 2,
+    "human_overrides": 0,
+    "ai_accuracy_pct": 100.0,
+    "last_updated": "2026-08-12T12:40:02.700600"
+  }
+}

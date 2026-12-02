@@ -1,0 +1,15 @@
+{
+  "dom_only": {
+    "average": 0.007193879997066688,
+    "median": 0.008760799995798152,
+    "p95": 0.009538999998767395,
+    "min": 0.004145599996263627,
+    "max": 0.009538999998767395
+  },
+  "image_extraction_after": 0.00011249999806750566,
+  "image_extraction_before": 12.037,
+  "vision_configured": false,
+  "completed_tasks": 0,
+  "end_to_end": null,
+  "connect_cdp": 0.4905908000000636
+}
